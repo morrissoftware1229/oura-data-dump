@@ -1,0 +1,6 @@
+# Ignore all files beginning with . except for .gitignore
+.*
+!.gitignore
+
+# Ignore all files ending with .txt
+*.txt
